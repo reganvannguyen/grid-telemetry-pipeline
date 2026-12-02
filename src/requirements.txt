@@ -11,6 +11,3 @@ requests
 # Exploratory Charts & Heatmaps
 matplotlib
 seaborn
-
-
-import zipfile
